@@ -1,5 +1,5 @@
 {
-  "start_date": "2026-12-10",
+  "start_date": "2026-12-12",
   "posts_per_day": 2,
   "disclosure": "PR / Amazonアソシエイトのリンクを含みます",
   "token_expires_at": "2027-01-13T08:33:39.883021+09:00",
@@ -7,73 +7,33 @@
   "posts": [
     {
       "product": "",
-      "text": "寝るとき、無音? 何か流す?\n\n私は無音。でも最近それで寝つけない。",
-      "reply": "耳だけ使うのが良さそうで、朗読を試すところです。\n\n30日は無料で試せるらしい↓\nhttps://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "鍋、週に何回してる?\n\nうちは気づくと3回。もはや主食。",
-      "reply": "つゆを変えるだけでだいぶ違うらしい。次はこのへんを買う↓\nhttps://www.amazon.co.jp/s?k=%E9%8D%8B%E3%81%A4%E3%82%86%20%E8%A9%B0%E3%82%81%E5%90%88%E3%82%8F%E3%81%9B&tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "大掃除、一気にやる? 分けてやる?\n\n毎年「分ける」って言って12月31日。",
-      "reply": "今年こそと思って、まとめて揃えようか迷ってる↓\nhttps://www.amazon.co.jp/s?k=%E5%A4%A7%E6%8E%83%E9%99%A4%20%E6%B4%97%E5%89%A4%20%E3%82%BB%E3%83%83%E3%83%88&tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "クリスマスケーキ、予約する? 当日に買う?\n\n去年当日に行って、売り切れてた。",
-      "reply": "冷凍で届くのもあるらしく、今年はこっちを見てる↓\nhttps://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%AD%20%E5%86%B7%E5%87%8D%20%E4%BA%88%E7%B4%84&tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "年賀状、出す? もうやめた?\n\nやめたいのに、やめ方が分からない。",
-      "reply": "手書きがつらいので、スタンプで逃げる方法を調べてた↓\nhttps://www.amazon.co.jp/s?k=%E5%B9%B4%E8%B3%80%E7%8A%B6%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%202027&tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "みかん、箱で買う? 袋で買う?\n\n箱で買うと、必ず下のほうがダメになる。",
-      "reply": "箱で頼むならこのあたりを見てる↓\nhttps://www.amazon.co.jp/s?k=%E3%81%BF%E3%81%8B%E3%82%93%20%E7%AE%B1%20%E8%A8%B3%E3%81%82%E3%82%8A&tag=uiire3224-22"
-    },
-    {
-      "product": "",
       "text": "初詣、行く? 行かない?\n\n毎年3日に行って、毎年混んでる。",
-      "reply": "並ぶのが分かってるので、貼るカイロを買い足す予定↓\nhttps://www.amazon.co.jp/s?k=%E8%B2%BC%E3%82%8B%E3%82%AB%E3%82%A4%E3%83%AD%20%E8%B2%BC%E3%82%8B%2030%E5%80%8B&tag=uiire3224-22"
+      "reply": "並ぶのが分かってるので、貼るカイロを箱で買い足す予定↓\nhttps://www.amazon.co.jp/dp/B000FQN97A?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "暖房、寝るとき消す? つけっぱなし?\n\n消すと寒い、つけると乾く。詰み。",
-      "reply": "布団の中だけ温めるほうが乾かないらしい↓\nhttps://www.amazon.co.jp/s?k=%E9%9B%BB%E6%B0%97%E6%95%B7%E6%AF%9B%E5%B8%83%20%E6%B4%97%E3%81%88%E3%82%8B%20%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB&tag=uiire3224-22"
+      "reply": "布団の中だけ温めれば乾かないらしい。これが気になってる↓\nhttps://www.amazon.co.jp/dp/B0FHVYQR8H?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "積んでる本、何冊ある?\n\n数えたくないので数えてない。",
-      "reply": "増やすのをやめたくて、読み放題にしようか迷ってます。\n\n読み放題、30日無料みたい↓\nhttps://www.amazon.co.jp/kindle-dbs/hz/signup?tag=uiire3224-22"
+      "reply": "増やすのをやめたくて、読み放題にしようか迷ってます。\n\n30日無料みたい↓\nhttps://www.amazon.co.jp/kindle-dbs/hz/signup?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "ストーブ派? エアコン派?\n\n実家はストーブ。今はエアコン。戻りたい。",
-      "reply": "足元だけ足すのが現実的かなと思って見てる↓\nhttps://www.amazon.co.jp/s?k=%E3%82%BB%E3%83%A9%E3%83%9F%E3%83%83%E3%82%AF%E3%83%95%E3%82%A1%E3%83%B3%E3%83%92%E3%83%BC%E3%82%BF%E3%83%BC%20%E5%B0%8F%E5%9E%8B&tag=uiire3224-22"
+      "reply": "足元だけ足すのが現実的かなと思って、小さいのを見てる↓\nhttps://www.amazon.co.jp/dp/B074P6MQB6?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "冬の乾燥、のどと肌どっちが先にくる?\n\n私はのど。朝カラカラ。",
-      "reply": "寝るとき用のマスクがあるらしい。試してみようかと↓\nhttps://www.amazon.co.jp/s?k=%E5%B0%B1%E5%AF%9D%E7%94%A8%20%E3%83%9E%E3%82%B9%E3%82%AF%20%E4%BF%9D%E6%B9%BF&tag=uiire3224-22"
+      "reply": "寝てるあいだ用のぬれマスクがあるらしい。試してみようかと↓\nhttps://www.amazon.co.jp/dp/B00XD8B5X2?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "散歩のとき、イヤホンする? しない?\n\nしないと5分で帰りたくなる。",
       "reply": "歩きながら本が読めるらしく、朗読が気になってます。\n\n30日無料だって↓\nhttps://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "年末の買い出し、いつ行く?\n\n28日が勝負。30日はもう戦場。",
-      "reply": "毎年持ち帰りで死ぬので、大きいのを1つ買おうか検討中↓\nhttps://www.amazon.co.jp/s?k=%E3%82%A8%E3%82%B3%E3%83%90%E3%83%83%E3%82%B0%20%E5%A4%A7%E5%AE%B9%E9%87%8F%20%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF&tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "福袋、買う? 買わない?\n\n中身が見える福袋は、もう福袋なんだろうか。",
-      "reply": "中身が分かるやつなら失敗しないかなと思って見てる↓\nhttps://www.amazon.co.jp/s?k=%E7%A6%8F%E8%A2%8B%202027%20%E4%B8%AD%E8%BA%AB%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B&tag=uiire3224-22"
     },
     {
       "product": "",
@@ -83,112 +43,87 @@
     {
       "product": "",
       "text": "風呂上がり、何分で寝てる?\n\n1時間空けろって言うけど、無理じゃない?",
-      "reply": "せめて保湿だけはしようと思って探してた↓\nhttps://www.amazon.co.jp/s?k=%E3%83%9C%E3%83%87%E3%82%A3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%20%E4%B9%BE%E7%87%A5%20%E5%A4%A7%E5%AE%B9%E9%87%8F&tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "寒い日の晩ごはん、鍋? カレー?\n\n迷って結局どっちも作らない日がある。",
-      "reply": "考えるのが面倒な日用に、買い置きを増やそうかと↓\nhttps://www.amazon.co.jp/s?k=%E3%83%AC%E3%83%88%E3%83%AB%E3%83%88%E3%82%AB%E3%83%AC%E3%83%BC%20%E8%A9%B0%E3%82%81%E5%90%88%E3%82%8F%E3%81%9B&tag=uiire3224-22"
+      "reply": "せめて保湿だけはしようと思って、結局これに戻ろうか検討中↓\nhttps://www.amazon.co.jp/dp/B00YQTWQB2?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "寝落ち、何かつけたまま? 消してから?\n\nつけたままだと夜中に起きる。",
-      "reply": "画面を消しても聴けるのが良さそうで、朗読が気になってます。\n\n30日は無料で試せるらしい↓\nhttps://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "マフラー、何本持ってる?\n\n5本あるのに、使うのは1本。",
-      "reply": "結局その1本しか使わないので、いいのを1本だけ探してる↓\nhttps://www.amazon.co.jp/s?k=%E3%83%9E%E3%83%95%E3%83%A9%E3%83%BC%20%E3%83%AC%E3%83%87%E3%82%A3%E3%83%BC%E3%82%B9%20%E3%82%AB%E3%82%B7%E3%83%9F%E3%83%A4&tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "インフルの予防接種、もう受けた?\n\n毎年「来週行く」って言ってる。",
-      "reply": "行く前に家のを買い替えようと思って見てた↓\nhttps://www.amazon.co.jp/s?k=%E4%BD%93%E6%B8%A9%E8%A8%88%20%E9%9D%9E%E6%8E%A5%E8%A7%A6%20%E6%97%A9%E3%81%84&tag=uiire3224-22"
+      "reply": "画面を消しても聴けるのが良さそうで、朗読が気になってます。\n\n30日は無料らしい↓\nhttps://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "待ち時間、スマホ? 本?\n\nスマホ開いて、気づくと何も見てない。",
-      "reply": "持ち歩かずに読めるほうが続きそうで、読み放題が気になってます。\n\n読み放題、30日無料みたい↓\nhttps://www.amazon.co.jp/kindle-dbs/hz/signup?tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "年末の冷蔵庫、空にする? そのまま?\n\n毎年おくから謎の瓶が出てくる。",
-      "reply": "もう謎の瓶を出したくないので、仕切りを買おうかと↓\nhttps://www.amazon.co.jp/s?k=%E5%86%B7%E8%94%B5%E5%BA%AB%20%E5%8F%8E%E7%B4%8D%E3%82%B1%E3%83%BC%E3%82%B9%20%E4%BB%95%E5%88%87%E3%82%8A&tag=uiire3224-22"
+      "reply": "持ち歩かずに読めるほうが続きそうで、読み放題が気になってます。\n\n30日無料だそう↓\nhttps://www.amazon.co.jp/kindle-dbs/hz/signup?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "湯たんぽ派? 電気派?\n\n湯たんぽは朝に冷たい塊になるのが難点。",
-      "reply": "充電式のがあるらしく、今年はそっちを見てる↓\nhttps://www.amazon.co.jp/s?k=%E6%B9%AF%E3%81%9F%E3%82%93%E3%81%BD%20%E5%85%85%E9%9B%BB%E5%BC%8F&tag=uiire3224-22"
+      "reply": "お湯を入れなくていい充電式があるらしい。今年はこれを見てる↓\nhttps://www.amazon.co.jp/dp/B0HG195WPK?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "朝、音かける? 静かなまま?\n\n静かすぎて二度寝する。",
-      "reply": "朝だけでも流すと違うらしいので、試そうかと思ってます。\n\n30日無料らしい↓\nhttps://www.amazon.co.jp/music/unlimited/?tag=uiire3224-22"
+      "reply": "朝だけでも流すと違うらしいので、試そうかと思ってます。\n\n30日無料みたい↓\nhttps://www.amazon.co.jp/music/unlimited/?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "冬のコート、洗う? クリーニング?\n\n去年はどっちもしなかった。",
-      "reply": "家で洗えるなら洗いたくて、専用の洗剤を調べてた↓\nhttps://www.amazon.co.jp/s?k=%E3%81%8A%E3%81%97%E3%82%83%E3%82%8C%E7%9D%80%E6%B4%97%E5%89%A4%20%E3%83%80%E3%82%A6%E3%83%B3&tag=uiire3224-22"
+      "reply": "家で洗えるなら洗いたくて、専用の洗剤を調べてた↓\nhttps://www.amazon.co.jp/dp/B0F2D35RWM?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "冬の朝ごはん、パン? ごはん?\n\n寒いとパンを焼く気力がない。",
-      "reply": "挟んで焼くだけのやつなら続くかなと思って見てる↓\nhttps://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%88%E3%82%B5%E3%83%B3%E3%83%89%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%20%E7%9B%B4%E7%81%AB&tag=uiire3224-22"
+      "reply": "挟んで焼くだけのやつなら続くかなと思って見てる↓\nhttps://www.amazon.co.jp/dp/B076V81ZKD?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "年末年始、ドラマ見る? 本読む?\n\n見るつもりが、寝てることが多い。",
-      "reply": "正月くらい読もうと思って、読み放題を検討中です。\n\n読み放題、30日無料みたい↓\nhttps://www.amazon.co.jp/kindle-dbs/hz/signup?tag=uiire3224-22"
-    },
-    {
-      "product": "",
-      "text": "お年玉、何歳まであげる?\n\n基準が分からなくて毎年迷う。",
-      "reply": "袋だけは毎年切らすので、今年は先に買っておく↓\nhttps://www.amazon.co.jp/s?k=%E3%83%9D%E3%83%81%E8%A2%8B%20%E3%81%8A%E5%B9%B4%E7%8E%89%20%E3%81%8B%E3%82%8F%E3%81%84%E3%81%84&tag=uiire3224-22"
+      "reply": "正月くらい読もうと思って、読み放題を検討中です。\n\n30日無料らしい↓\nhttps://www.amazon.co.jp/kindle-dbs/hz/signup?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "白湯、飲んでる? 飲んでない?\n\n3日続いたことがない。",
-      "reply": "沸かすのが面倒で続かないので、小さいのを探してた↓\nhttps://www.amazon.co.jp/s?k=%E9%9B%BB%E6%B0%97%E3%82%B1%E3%83%88%E3%83%AB%20%E5%B0%8F%E3%81%95%E3%81%84%20%E6%B8%A9%E5%BA%A6%E8%AA%BF%E7%AF%80&tag=uiire3224-22"
+      "reply": "沸かすのが面倒で続かないので、温度を決められる小さいのを探してた↓\nhttps://www.amazon.co.jp/dp/B09SQ32PHB?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "家にいるとき、音つけっぱなし?\n\nテレビは見てないのに、ついてる。",
-      "reply": "テレビの代わりに流せるものを試そうかと思ってます。\n\n30日無料らしい↓\nhttps://www.amazon.co.jp/music/unlimited/?tag=uiire3224-22"
+      "reply": "テレビの代わりに流せるものを試そうかと思ってます。\n\n30日無料だって↓\nhttps://www.amazon.co.jp/music/unlimited/?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "冬の部屋干し、どこに干してる?\n\nうちはリビング。来客のとき慌てて隠す。",
-      "reply": "隠せるタイプがあるらしく、買い替えを検討中↓\nhttps://www.amazon.co.jp/s?k=%E5%AE%A4%E5%86%85%E7%89%A9%E5%B9%B2%E3%81%97%20%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%20%E3%82%B9%E3%83%AA%E3%83%A0&tag=uiire3224-22"
+      "reply": "たたんでしまえるタイプに買い替えようか検討中↓\nhttps://www.amazon.co.jp/dp/B018GJXJCM?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "電気代、去年より上がった?\n\n先月の請求を見て、暖房を1度下げた。",
-      "reply": "窓から逃げるぶんが大きいらしいので、まず貼ってみようかと↓\nhttps://www.amazon.co.jp/s?k=%E7%AA%93%20%E6%96%AD%E7%86%B1%E3%82%B7%E3%83%BC%E3%83%88%20%E7%B5%90%E9%9C%B2%E9%98%B2%E6%AD%A2&tag=uiire3224-22"
+      "reply": "窓から逃げるぶんが大きいらしいので、まず貼ってみようかと↓\nhttps://www.amazon.co.jp/dp/B0D83W7CTH?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "寝る前、読む? 見る?\n\n読むつもりで開いて、見て終わる。",
-      "reply": "暗くても読めるほうが続きそうなので、電子を試す予定です。\n\n読み放題、30日無料みたい↓\nhttps://www.amazon.co.jp/kindle-dbs/hz/signup?tag=uiire3224-22"
+      "reply": "暗くても読めるほうが続きそうなので、電子を試す予定です。\n\n30日無料みたい↓\nhttps://www.amazon.co.jp/kindle-dbs/hz/signup?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "冬のスリッパ、履く? 裸足?\n\n裸足だとフローリングが冷たすぎる。",
-      "reply": "底が厚いやつじゃないと意味がないらしい↓\nhttps://www.amazon.co.jp/s?k=%E3%83%AB%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%A5%E3%83%BC%E3%82%BA%20%E5%BA%95%20%E5%8E%9A%E3%81%84%20%E3%81%82%E3%81%A3%E3%81%9F%E3%81%8B%E3%81%84&tag=uiire3224-22"
+      "reply": "足首まであるタイプじゃないと意味がないらしい↓\nhttps://www.amazon.co.jp/dp/B0HSVNSF3L?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "帰省する? 家にいる?\n\n移動時間が年々しんどくなってきた。",
-      "reply": "移動中に目を使わずに済むのが良さそうで、朗読が気になってます。\n\n30日無料だって↓\nhttps://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=uiire3224-22"
+      "reply": "移動中に目を使わずに済むのが良さそうで、朗読が気になってます。\n\n30日無料だそう↓\nhttps://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "冬のゴミ出し、朝つらくない?\n\n私はつらい。玄関まで5歩なのに。",
-      "reply": "溜めがちなので、においが出ない袋を買い足す予定↓\nhttps://www.amazon.co.jp/s?k=%E9%98%B2%E8%87%AD%E8%A2%8B%20%E3%82%B4%E3%83%9F%E8%A2%8B%20%E3%81%8A%E3%82%80%E3%81%A4&tag=uiire3224-22"
+      "reply": "溜めがちなので、においが出ない袋を買い足す予定↓\nhttps://www.amazon.co.jp/dp/B08M5F8LVB?tag=uiire3224-22"
     },
     {
       "product": "",
       "text": "お風呂、何度にしてる?\n\n41度。でも冬は42度にしたくなる。",
-      "reply": "炭酸系が温まるらしく、次はこのあたりを買う↓\nhttps://www.amazon.co.jp/s?k=%E7%82%AD%E9%85%B8%E5%85%A5%E6%B5%B4%E5%89%A4%20%E8%A9%B0%E3%82%81%E5%90%88%E3%82%8F%E3%81%9B&tag=uiire3224-22"
+      "reply": "炭酸系が温まるらしく、次はこれを買う↓\nhttps://www.amazon.co.jp/dp/B07P8S3D8K?tag=uiire3224-22"
     }
   ]
 }
