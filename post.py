@@ -72,7 +72,7 @@ def slot_of(hour):
     return None
 
 
-def recent_posts(user_id, token, limit=12):
+def recent_posts(user_id, token, limit=100):
     """直近の自分の投稿(本文と投稿時刻)を取得する。取れなければ None"""
     try:
         data = api("GET", f"{user_id}/threads", {
@@ -90,9 +90,13 @@ def recent_posts(user_id, token, limit=12):
 def choose_index(cfg, posts, now, recent):
     """posts の番号を決める(0始まり)。
 
-    時刻の「枠」ではなく、**今日すでに何件投稿したか**で決める。
-    GitHub Actions の定時実行は数時間ずれることがあり、枠で決めていると
-    昼の実行が夜の枠に流れ込んで1日2回に減ってしまうため(10/15〜実際に発生)。
+    **start_date 以降に実際に投稿した本数**をそのまま次の番号にする。
+
+    以前は「経過日数 × posts_per_day + 今日の件数」で計算していたが、
+    GitHub Actions の定時実行はスキップされることがあり、実際の配信が
+    1日 posts_per_day 回に届かないと、その差のぶんだけ番号が永久に飛んでいた
+    (12/12〜12/16 で index 1 と 7 が未投稿のまま消えた。11〜12月で計8本)。
+    実績を数えれば、何回スキップされても1本も飛ばない。
 
     戻り値: 番号 / None(今は投稿しない) / "exhausted"(リストを使い切り)
     """
@@ -109,8 +113,7 @@ def choose_index(cfg, posts, now, recent):
         return None  # 連投を避ける(短時間に続けて出すとスパム扱いされやすい)
 
     start = datetime.strptime(cfg["start_date"], "%Y-%m-%d").date()
-    days = max((now.date() - start).days, 0)
-    n = days * per_day + len(today)
+    n = len([t for t, _ in recent if t.date() >= start])
     if n >= len(posts):
         return "exhausted"
     return n
